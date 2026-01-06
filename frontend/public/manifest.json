@@ -1,0 +1,20 @@
+{
+  "name": "鲜桃园",
+  "short_name": "鲜桃园",
+  "description": "高端水果电商平台，提供优质猕猴桃等水果",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4CAF50",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "categories": ["shopping", "food", "lifestyle"],
+  "lang": "zh-CN",
+  "dir": "ltr"
+}
